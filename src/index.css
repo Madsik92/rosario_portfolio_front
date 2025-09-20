@@ -1,1 +1,42 @@
 @import "tailwindcss";
+
+
+:root {
+    --font-family: 'Roboto', sans-serif;
+
+    --color-navbar-bg: #9E5EB4;
+    --color-navbar-text: #F4F4F9;
+
+    --color-footer-bg: #141116;
+    --color-footer-text: #F4F4F9;
+
+    --color-background: #2B2829;
+    --color-body-text: #F4F4F9;
+    --color-title-text: #F4F4F9;
+    --color-card-bg: #5B585C;
+
+/* Cor de destaque para ambos os temas */
+    --color-accent: #9F5EB5;
+}
+
+.light-mode {
+    /* Cores para o tema claro */
+    /* usar mais tarde */
+    --color-background: #F4F4F4;
+    --color-body-text: #363636;
+    --color-title-text: #3E2547;
+    --color-card-bg: #ffffff;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-body-text);
+}
+
+.title-text {
+    color: var(--color-title-text);
+}
+
+.card-container {
+    background-color: var(--color-card-bg);
+}

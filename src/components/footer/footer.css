@@ -1,0 +1,8 @@
+.footer-container {
+    background-color: var(--color-footer-bg);
+    color: var(--color-footer-text);
+}
+
+.footer-links a {
+    color: var(--color-footer-text);
+}

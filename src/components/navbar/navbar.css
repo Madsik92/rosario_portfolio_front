@@ -1,0 +1,8 @@
+.navbar-container {
+    background-color: var(--color-navbar-bg);
+    color: var(--color-navbar-text);
+}
+
+.navbar-links a {
+    color: var(--color-navbar-text);
+}
